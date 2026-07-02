@@ -1,0 +1,24 @@
+# --- Core MCP & Server ---
+mcp>=1.26.0
+fastmcp
+uvicorn>=0.42.0
+
+# --- Database Connectivity (NeonDB/Postgres) ---
+# Note: You were using psycopg2 logic, but psycopg (v3) is the modern standard.
+# If staying with your current code, use psycopg2-binary.
+psycopg2-binary
+python-dotenv>=1.1.1
+
+# --- AI & Agentic Frameworks ---
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.63
+crewai>=1.12.2
+openai>=1.109.1
+
+# --- Data Handling & Utilities ---
+pandas>=2.3.3
+numpy>=1.26.4
+pydantic>=2.11.10
+httpx>=0.28.1
+requests>=2.33.1
